@@ -1,0 +1,13 @@
+import RidgeOccupationSix
+
+open RidgeOccupationSix
+#print axioms CanonicalNativeBoundaryTransfer.canonical_hankel_pair_posDef_of_le_six
+#print axioms transfer_lower
+#print axioms occupation_lower_any_cutoff
+#print axioms crossed_margin_le_six
+#print axioms occupation_margin_le_six
+#print axioms ridge_from_seven_iff
+#print axioms occupation_from_seven_iff
+#print axioms positive_charge_le_sensitivity
+#print axioms occupation_lower_all_late
+#print axioms six_shared_margin
