@@ -1,0 +1,10 @@
+axiom output passed (7 report(s))
+axiom output passed (9 report(s))
+axiom output passed (8 report(s))
+'StreamAction.fuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StreamAction.hankel_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StreamAction.projected_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StreamAction.deflate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StreamAction.state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StreamAction.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+axiom output passed (6 report(s))
