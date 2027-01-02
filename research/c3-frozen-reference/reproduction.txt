@@ -1,0 +1,13 @@
+cutoff 128 remainder [1.12444e-84 +/- 3.41e-90]
+128 H 24 head positive 12 full positive 24 delta [0.993701788271 +/- 4.47e-13] Schur cost [1.00000000000 +/- 3e-17]
+128 K 24 head positive 12 full positive 24 delta [3.24611011997 +/- 4.46e-12] Schur cost [1.00000000000 +/- 3e-17]
+cutoff 256 remainder [4.82110e-244 +/- 2.23e-251]
+256 H 24 head positive 13 full positive 24 delta [3.31269619977 +/- 1.69e-12] Schur cost [1.00000000000 +/- 3e-17]
+256 K 24 head positive 14 full positive 24 delta [1.82872326112 +/- 3.00e-12] Schur cost [1.00000000000 +/- 3e-17]
+cutoff 512 remainder [3.71235e-570 +/- 1.50e-576]
+512 H 24 head positive 14 full positive 24 delta [1.96155063346 +/- 1.42e-12] Schur cost [1.00000000000 +/- 3e-17]
+512 K 24 head positive 15 full positive 24 delta [0.824306676447 +/- 2.33e-13] Schur cost [1.00000000000 +/- 3e-17]
+cutoff 1200 remainder [1.60005e-1197 +/- 4.10e-1203]
+1200 H 24 head positive 16 full positive 24 delta [0.286753743594 +/- 3.76e-13] Schur cost [1.00000000000 +/- 3e-17]
+1200 K 24 head positive 16 full positive 24 delta [1.23460318840 +/- 3.16e-13] Schur cost [1.00000000000 +/- 3e-17]
+Four CSVs reproduced.
