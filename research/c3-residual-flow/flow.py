@@ -58,7 +58,8 @@ def fixed(x, digits):
     return arb(round(Fraction(int(b)) * Fraction(2) ** int(e) * scale)) / scale
 
 
-def head_basis(h, s):
+def head_basis(h, s, count=None):
+    count = N if count is None else count
     # The entire proposal depends only on the head. Allow a signed pivot,
     # but stop if it is unresolved; a negative pivot is not positivity.
     mid = [x.mid() for x in h]
@@ -67,7 +68,7 @@ def head_basis(h, s):
     last = None
     P = []
     signs = []
-    for r in range(N):
+    for r in range(count):
         sq = [arb(0)] * (2 * r + 1)
         for i, x in enumerate(p):
             for j, y in enumerate(p):
@@ -81,7 +82,7 @@ def head_basis(h, s):
             break
         signs.append(1 if d > 0 else -1)
         P.append([x / abs(d).sqrt() for x in p])
-        if r == N - 1:
+        if r == count - 1:
             break
         alpha = (energy(s + 1) / d).mid()
         beta = (d / last).mid() if r else arb(0)
@@ -308,4 +309,5 @@ def run():
             print("passed", M, flush=True)
 
 
-run()
+if __name__ == "__main__":
+    run()
