@@ -1,0 +1,7 @@
+'AnisotropicReserve.share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnisotropicReserve.normalized_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnisotropicReserve.prod_sub_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnisotropicReserve.history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnisotropicReserve.history_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnisotropicReserve.last_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnisotropicReserve.sensitivity_contract' depends on axioms: [propext, Classical.choice, Quot.sound]

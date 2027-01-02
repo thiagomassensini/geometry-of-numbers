@@ -1,0 +1,6 @@
+import NineSource
+open CarryIntegralCertificate
+set_option maxRecDepth 65536
+set_option maxHeartbeats 96000000
+#eval tabledFullThetaMomentBox 38
+#eval tabledFullThetaMomentBox 40
