@@ -1,0 +1,5 @@
+'CarryMaterial.ratio_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryMaterial.reference_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryMaterial.green_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryMaterial.synthesis_green' depends on axioms: [propext, Quot.sound]
+'CarryMaterial.pivot_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
