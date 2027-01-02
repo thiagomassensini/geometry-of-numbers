@@ -1,0 +1,8 @@
+'Collective.first_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.second_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.moments_from_cumulants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.tilt_cumulant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.slack_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.fourth_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.signed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.shared_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
