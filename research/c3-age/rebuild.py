@@ -118,16 +118,17 @@ def material_tail(cutoff, z, coeffs, degree, shift=0, wide_disk=False):
     return (-((a + z) * x.log())).exp() * enclosed, error
 
 
-ctx.prec = 8500
-ctx.cap = 421
-z = arb_series([0, 1])
-head, completion = head_and_factor(1200, z)
-print("head", flush=True)
-tail, rem = material_tail(1200, z, material_coefficients(1100), 420, wide_disk=True)
-log = (completion * (head + tail)).log()
-mom = [(-1) ** k * (k + 1) * log[2 * k + 2] for k in range(208)]
-with open(sys.argv[1], "w") as f:
-    for x in mom:
-        assert x.is_finite()
-        print(x.str(2565), file=f)
-print("source", rem.str(10), mom[-1].str(10))
+if __name__ == "__main__":
+    ctx.prec = 8500
+    ctx.cap = 421
+    z = arb_series([0, 1])
+    head, completion = head_and_factor(1200, z)
+    print("head", flush=True)
+    tail, rem = material_tail(1200, z, material_coefficients(1100), 420, wide_disk=True)
+    log = (completion * (head + tail)).log()
+    mom = [(-1) ** k * (k + 1) * log[2 * k + 2] for k in range(208)]
+    with open(sys.argv[1], "w") as f:
+        for x in mom:
+            assert x.is_finite()
+            print(x.str(2565), file=f)
+    print("source", rem.str(10), mom[-1].str(10))

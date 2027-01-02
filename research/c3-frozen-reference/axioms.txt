@@ -1,0 +1,7 @@
+'FrozenReference.four_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenReference.log_derivative_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenReference.frozen_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenReference.quadratic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenReference.frozen_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenReference.readdress' depends on axioms: [propext]
+'FrozenReference.terminal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
