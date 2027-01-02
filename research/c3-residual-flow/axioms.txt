@@ -1,0 +1,18 @@
+'FrozenReference.four_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenReference.log_derivative_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenReference.frozen_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenReference.quadratic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenReference.frozen_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenReference.readdress' depends on axioms: [propext]
+'FrozenReference.terminal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+axiom output passed (7 report(s))
+'ResidualFlow.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualFlow.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualFlow.channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualFlow.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualFlow.frozen_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualFlow.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualFlow.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualFlow.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualFlow.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+axiom output passed (9 report(s))
