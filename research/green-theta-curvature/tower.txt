@@ -1,0 +1,1 @@
+32 exact all-order-pattern triangular reductions, orders 1--16, two signed inputs
